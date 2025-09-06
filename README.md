@@ -10,7 +10,8 @@ git clone https://github.com/romanulanov/qa-service.git
 ## Важное ! Файл `.env`
 Для работы сайта необходимо создать файл `.env`, вида
 
-- `DEBUG` — дебаг-режим. Поставьте `False`.
+- `ALLOWED_HOSTS` — необходимо указать список хостов, с которых разрешены запросы.
+- `DEBUG` — дебаг-режим. Поставьте `True`.
 - `POSTGRES_DB` — имя базы данных, которую будет использовать Django.
 - `POSTGRES_USER` — пользователь PostgreSQL с правами на эту БД.
 - `POSTGRES_PASSWORD` — пароль этого пользователя.
@@ -19,7 +20,8 @@ git clone https://github.com/romanulanov/qa-service.git
 - `SECRET_KEY` — секретный ключ проекта. Он отвечает за шифрование на сайте. Например, им зашифрованы все пароли на вашем сайте.
 
 ```sh
-DEBUG=False
+ALLOWED_HOSTS=127.0.0.1,localhost,web
+DEBUG=True
 POSTGRES_DB=qa_service
 POSTGRES_HOST=db
 POSTGRES_PASSWORD=super_secret_password
